@@ -1,0 +1,145 @@
+@charset "UTF-8";
+
+body {
+    font-family: Arial, sans-serif;
+   
+    margin: 0;
+    padding: 0;
+   background: url('/image/img3.jpg') no-repeat center center fixed;
+
+    background-size: cover;
+}
+
+.container {
+   
+    backdrop-filter: blur(10px);
+    width: 90%;
+    margin: 120px auto 50px auto;
+    padding: 20px;
+    border-radius: 8px;
+    box-sizing: border-box;
+    min-height: calc(100vh - 150px);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.book-list-title {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.section-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.filter-section,
+.search-section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+    background: #fff;
+    padding: 15px 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.filter-section select,
+.search-section input[type="text"] {
+    padding: 8px 12px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    min-width: 180px;
+}
+
+/* Blue Buttons for Filter and Search */
+.btn {
+    padding: 8px 15px;
+    background-color: #007BFF;  /* Blue */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #0056b3; /* Darker blue */
+}
+
+/* Table and Actions */
+.table-wrapper {
+    overflow-x: auto;
+    width: 100%;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 800px;
+    margin-top: 40px;
+    background-color: white;
+}
+
+table th,
+table td {
+    text-align: center;
+    padding: 10px;
+    border: 1px solid #ddd;
+}
+
+table th {
+    background-color: burlywood;
+    font-weight: bold;
+}
+
+table tr:hover {
+    background-color: #e0e0e0;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.edit-btn,
+.delete-btn {
+    padding: 5px 10px;
+    text-decoration: none;
+    color: white;
+    border-radius: 4px;
+    margin-right: 5px;
+}
+
+
+
+
+@media (max-width: 768px) {
+    .section-wrapper {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    table {
+        min-width: 600px;
+    }
+}
+
+@media (max-width: 480px) {
+    table {
+        min-width: 500px;
+    }
+
+    .filter-section,
+    .search-section {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
