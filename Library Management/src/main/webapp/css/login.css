@@ -1,0 +1,114 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: url('./img2.jpg') no-repeat center center fixed;
+    background-size: cover;
+}
+
+
+
+.login-box {
+    margin: 120px auto 0 auto;
+    width: 320px;
+    padding: 30px 25px;
+    background-color: rgba(255, 255, 255, 0.25);
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.15);
+}
+
+
+.login-box h2 {
+    text-align: center;
+    color: #000;
+    margin-bottom: 25px;
+}
+
+
+.login-box form div {
+    margin-bottom: 18px;
+}
+
+.login-box label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #333;
+}
+
+.login-box input[type="text"],
+.login-box input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+
+.submit-button {
+    display: inline-block;
+    width: 100%;
+    padding: 12px;
+    background-color: green;
+    color: white;
+    text-align: center;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.submit-button:hover {
+    background-color: darkgreen;
+}
+
+
+.login-box p {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+    color: #222;
+}
+
+.login-box a {
+    color: purple;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.login-box a:hover {
+    text-decoration: underline;
+}
+
+
+
+@media only screen and (max-width: 480px) {
+    .login-box {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .login-box h2 {
+        font-size: 20px;
+    }
+
+    .login-box label,
+    .login-box input {
+        font-size: 14px;
+    }
+
+    .submit-button {
+        font-size: 15px;
+        padding: 10px;
+    }
+
+    .login-box p {
+        font-size: 13px;
+    }
+}
